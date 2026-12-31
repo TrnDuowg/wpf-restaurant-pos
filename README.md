@@ -1,6 +1,5 @@
 #  Hệ Thống Quản Lý Nhà Hàng (Restaurant Management System)
 
-> Bài tập lớn môn Lập trình Hướng đối tượng (OOP)
 > 
 > **Công nghệ:** C# WPF - MVVM - SQL Server
 
